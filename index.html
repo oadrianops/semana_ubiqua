@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maraverde — Sustentabilidade com raízes na Ilha de Marajó</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/theme.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container navbar">
+        <a class="navbar__brand" href="index.html">
+          <img src="assets/images/maraverde-logo.svg" alt="Logotipo Maraverde" />
+          Maraverde
+        </a>
+        <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-navbar-toggle>
+          <span class="sr-only">Abrir menu</span>
+          ☰
+        </button>
+        <nav aria-label="Principal">
+          <ul class="navbar__menu">
+            <li><a data-nav-link href="index.html">Início</a></li>
+            <li><a data-nav-link href="marketplace.html">Marketplace</a></li>
+            <li><a data-nav-link href="relatorios.html">Relatórios</a></li>
+            <li><a data-nav-link href="cadastro.html">Cadastro</a></li>
+            <li data-role-target="guest"><a class="btn btn--ghost" data-action-login href="login.html">Entrar</a></li>
+            <li data-role-target="auth"><button class="btn btn--ghost" type="button" data-action-logout hidden>Sair</button></li>
+          </ul>
+          <div class="navbar__menu--mobile" id="menu-principal" data-navbar-menu hidden>
+            <a data-nav-link href="index.html">Início</a>
+            <a data-nav-link href="marketplace.html">Marketplace</a>
+            <a data-nav-link href="relatorios.html">Relatórios</a>
+            <a data-nav-link href="cadastro.html">Cadastro</a>
+            <a class="btn" data-role-target="guest" data-action-login href="login.html">Entrar</a>
+            <button class="btn btn--ghost" type="button" data-role-target="auth" data-action-logout hidden>Sair</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="hero">
+            <div class="hero__text">
+              <span class="badge">Sustentabilidade com raízes marajoaras</span>
+              <h1>Maraverde — sustentabilidade com raízes na Ilha de Marajó</h1>
+              <p>
+                Plataforma de comércio e rastreabilidade de créditos de carbono construída para valorizar produtores da Amazônia
+                e entregar transparência às empresas que compensam emissões.
+              </p>
+              <div class="flex">
+                <a class="btn" href="login.html" data-primary-cta>Entrar na plataforma</a>
+                <a class="btn btn--ghost" href="marketplace.html" data-secondary-cta>Explorar créditos</a>
+              </div>
+            </div>
+            <div class="island-outline" tabindex="0" data-island-outline aria-label="Contorno interativo da Ilha do Marajó">
+              <svg viewBox="0 0 420 360" role="img" aria-hidden="true">
+                <path
+                  d="M340 134c6 54-9 111-50 151-41 41-108 62-162 45-62-20-103-85-103-150 0-54 32-102 78-125 48-24 113-21 159 6 44 26 70 76 78 73z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" style="background: color-mix(in srgb, var(--sand) 80%, white);">
+        <div class="container stack">
+          <header class="stack">
+            <h2>Missão, visão e valores</h2>
+            <p class="text-muted">
+              O ecossistema Maraverde integra monitoramento por satélite, inteligência artificial e impacto social na Ilha do
+              Marajó.
+            </p>
+          </header>
+          <div class="grid grid--responsive">
+            <article class="card card--accent">
+              <h3>Missão</h3>
+              <p>Conectar créditos de carbono amazônicos a empresas comprometidas com a transição climática justa.</p>
+            </article>
+            <article class="card card--accent">
+              <h3>Visão</h3>
+              <p>Tornar-se referência em rastreabilidade transparente e validação ambiental acessível para o Marajó.</p>
+            </article>
+            <article class="card card--accent">
+              <h3>Valores</h3>
+              <ul>
+                <li>Protagonismo das comunidades marajoaras</li>
+                <li>Dados abertos e auditáveis</li>
+                <li>Equidade climática e social</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" style="background: rgba(237, 230, 210, 0.6);">
+        <div class="container stack">
+          <header class="stack">
+            <h2>Impacto monitorado no Marajó</h2>
+            <p class="text-muted">
+              Dados públicos e auditáveis alimentam transparência para comunidades, empresas e universidades acompanharem a jornada de descarbonização.
+            </p>
+          </header>
+          <div class="grid grid--responsive" data-impact-cards></div>
+          <article class="card">
+            <h3>Histórico público de transações</h3>
+            <p class="text-muted">Registros anonimizados de créditos negociados na plataforma.</p>
+            <div class="table-wrapper">
+              <table class="table" data-public-history>
+                <thead>
+                  <tr>
+                    <th>Data</th>
+                    <th>Origem</th>
+                    <th>Quantidade</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section section--tight" style="background: var(--forest); color: var(--white);">
+      <div class="container stack">
+        <div class="flex justify-between flex--wrap">
+          <h2 style="color: var(--white);">Maraverde</h2>
+          <a class="btn btn--ghost" style="color: var(--white); border-color: rgba(255,255,255,0.4);" href="mailto:contato@maraverde.eco">
+            contato@maraverde.eco
+          </a>
+        </div>
+        <p style="color: rgba(255,255,255,0.82); max-width: 600px;">
+          Protótipo desenvolvido para o desafio Semana Ubíqua – UNAMA. Inspirado na biodiversidade amazônica e na força da Ilha de
+          Marajó.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/ui.js"></script>
+    <script type="module" src="assets/js/router.js"></script>
+    <script type="module" src="assets/js/pages/home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cred-001",
+    "producerId": "usr-produtor-01",
+    "area": 45,
+    "quantity": 150,
+    "pricePerTon": 320,
+    "createdAt": "2024-02-12",
+    "location": "Soure - Ilha do Marajó",
+    "status": "aprovado",
+    "coveragePercent": 88,
+    "confidence": 0.78,
+    "note": "Área apresenta cobertura vegetal densa com regeneração ativa."
+  },
+  {
+    "id": "cred-002",
+    "producerId": "usr-produtor-01",
+    "area": 30,
+    "quantity": 90,
+    "pricePerTon": 305,
+    "createdAt": "2024-03-04",
+    "location": "Salvaterra - Ilha do Marajó",
+    "status": "pendente_auditoria",
+    "coveragePercent": 67,
+    "confidence": 0.58,
+    "note": "Cobertura em expansão, recomenda-se nova imagem em 45 dias."
+  },
+  {
+    "id": "cred-003",
+    "producerId": "usr-produtor-02",
+    "area": 28,
+    "quantity": 70,
+    "pricePerTon": 295,
+    "createdAt": "2024-01-20",
+    "location": "Chaves - Ilha do Marajó",
+    "status": "aprovado",
+    "coveragePercent": 81,
+    "confidence": 0.7,
+    "note": "Manguezal com alta vitalidade e carbono estável."
+  },
+  {
+    "id": "cred-004",
+    "producerId": "usr-produtor-02",
+    "area": 34,
+    "quantity": 95,
+    "pricePerTon": 315,
+    "createdAt": "2024-03-18",
+    "location": "Ponta de Pedras - Ilha do Marajó",
+    "status": "em_negociacao",
+    "coveragePercent": 73,
+    "confidence": 0.62,
+    "note": "Cobertura saudável e conectividade de corredores ecológicos."
+  }
+]

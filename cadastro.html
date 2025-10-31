@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar Conta | Maraverde</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/theme.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/utilities.css" />
+  </head>
+  <body data-page="cadastro">
+    <header class="site-header">
+      <div class="container navbar">
+        <a class="navbar__brand" href="index.html">
+          <img src="assets/images/maraverde-logo.svg" alt="Logotipo Maraverde" />
+          Maraverde
+        </a>
+        <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-navbar-toggle>
+          <span class="sr-only">Abrir menu</span>
+          ☰
+        </button>
+        <nav aria-label="Principal">
+          <ul class="navbar__menu">
+            <li><a data-nav-link href="index.html">Início</a></li>
+            <li><a data-nav-link href="marketplace.html">Marketplace</a></li>
+            <li><a data-nav-link href="relatorios.html">Relatórios</a></li>
+            <li data-role-target="guest"><a class="btn btn--ghost" data-action-login href="login.html">Entrar</a></li>
+            <li data-role-target="auth"><button class="btn btn--ghost" type="button" data-action-logout hidden>Sair</button></li>
+          </ul>
+          <div class="navbar__menu--mobile" id="menu-principal" data-navbar-menu hidden>
+            <a data-nav-link href="index.html">Início</a>
+            <a data-nav-link href="marketplace.html">Marketplace</a>
+            <a data-nav-link href="relatorios.html">Relatórios</a>
+            <a class="btn" data-role-target="guest" data-action-login href="login.html">Entrar</a>
+            <button class="btn btn--ghost" type="button" data-role-target="auth" data-action-logout hidden>Sair</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); align-items: start;">
+        <article class="card card--accent">
+          <h1>Faça parte do ecossistema</h1>
+          <p class="text-muted">
+            Cadastre sua organização como produtora, empresa parceira ou administradora para acessar recursos exclusivos e IA
+            transparente.
+          </p>
+          <ul>
+            <li>Integração com validação por imagem de satélite</li>
+            <li>EcoScore com recomendações de impacto</li>
+            <li>Marketplace verde com negociação assistida</li>
+          </ul>
+        </article>
+
+        <form class="card" data-form-cadastro novalidate>
+          <h2>Criar conta</h2>
+          <div class="alert" data-feedback hidden></div>
+          <div class="grid" style="gap: 1.25rem;">
+            <div class="form-group">
+              <label for="nome">Nome ou organização</label>
+              <input type="text" id="nome" name="nome" required placeholder="Associação Verde do Marajó" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required placeholder="seunome@maraverde.eco" />
+            </div>
+            <div class="form-group">
+              <label for="senha">Senha</label>
+              <input type="password" id="senha" name="senha" minlength="4" required placeholder="Crie uma senha" />
+            </div>
+            <div class="form-group">
+              <label for="perfil">Perfil</label>
+              <select id="perfil" name="perfil" required>
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="produtor">Produtor</option>
+                <option value="empresa">Empresa</option>
+                <option value="admin">Administrador</option>
+              </select>
+            </div>
+
+            <fieldset class="card card--accent" data-section-produtor hidden>
+              <legend class="sr-only">Informações do produtor</legend>
+              <div class="form-group">
+                <label for="area">Área reflorestada (ha)</label>
+                <input type="number" id="area" name="area" min="0" step="0.1" />
+              </div>
+              <div class="form-group">
+                <label for="empregos">Empregos locais gerados</label>
+                <input type="number" id="empregos" name="empregos" min="0" />
+              </div>
+            </fieldset>
+
+            <fieldset class="card card--accent" data-section-empresa hidden>
+              <legend class="sr-only">Informações da empresa</legend>
+              <div class="form-group">
+                <label for="saldoInicial">Saldo inicial de créditos (tCO₂)</label>
+                <input type="number" id="saldoInicial" name="saldoInicial" min="0" />
+              </div>
+              <div class="form-group">
+                <label for="emissoes">Emissões compensadas (tCO₂)</label>
+                <input type="number" id="emissoes" name="emissoes" min="0" />
+              </div>
+            </fieldset>
+
+            <button class="btn" type="submit">Cadastrar</button>
+            <small>Após o cadastro, você será redirecionado para realizar o login.</small>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script type="module" src="assets/js/ui.js"></script>
+    <script type="module" src="assets/js/router.js"></script>
+    <script type="module" src="assets/js/pages/cadastro.js"></script>
+  </body>
+</html>

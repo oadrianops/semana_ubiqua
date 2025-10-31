@@ -1,0 +1,38 @@
+[
+  {
+    "userId": "usr-produtor-01",
+    "score": 86,
+    "updatedAt": "2024-03-22T14:00:00.000Z",
+    "breakdown": [
+      { "id": "area", "contribution": 40 },
+      { "id": "employment", "contribution": 22 },
+      { "id": "transactions", "contribution": 14 },
+      { "id": "coverage", "contribution": 10 }
+    ],
+    "recommendation": "Ótimo desempenho. Invista em monitoramento contínuo por satélite e programas sociais."
+  },
+  {
+    "userId": "usr-produtor-02",
+    "score": 74,
+    "updatedAt": "2024-03-22T14:00:00.000Z",
+    "breakdown": [
+      { "id": "area", "contribution": 32 },
+      { "id": "employment", "contribution": 18 },
+      { "id": "transactions", "contribution": 12 },
+      { "id": "coverage", "contribution": 12 }
+    ],
+    "recommendation": "Ótimo desempenho. Invista em monitoramento contínuo por satélite e programas sociais."
+  },
+  {
+    "userId": "usr-empresa-01",
+    "score": 68,
+    "updatedAt": "2024-03-22T14:00:00.000Z",
+    "breakdown": [
+      { "id": "area", "contribution": 30 },
+      { "id": "employment", "contribution": 14 },
+      { "id": "transactions", "contribution": 14 },
+      { "id": "coverage", "contribution": 10 }
+    ],
+    "recommendation": "Priorize ações de restauração e capacitação local para elevar o EcoScore."
+  }
+]

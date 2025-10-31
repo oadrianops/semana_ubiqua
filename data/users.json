@@ -1,0 +1,53 @@
+[
+  {
+    "id": "usr-admin-01",
+    "name": "Equipe Maraverde",
+    "email": "admin@maraverde.eco",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "usr-empresa-01",
+    "name": "Verde Amazônia S.A.",
+    "email": "empresa@verdeamazonia.com",
+    "password": "empresa123",
+    "role": "empresa",
+    "saldoCreditos": 420,
+    "emissoesCompensadas": 1280,
+    "areaProjetos": 540,
+    "parceirosAtivos": 8
+  },
+  {
+    "id": "usr-empresa-02",
+    "name": "BioEnergia Pará",
+    "email": "relacoes@bioenergiapara.com",
+    "password": "empresa123",
+    "role": "empresa",
+    "saldoCreditos": 190,
+    "emissoesCompensadas": 640,
+    "areaProjetos": 280,
+    "parceirosAtivos": 4
+  },
+  {
+    "id": "usr-produtor-01",
+    "name": "Associação Refloresta Marajó",
+    "email": "contato@reflorestamarajo.org",
+    "password": "produtor123",
+    "role": "produtor",
+    "areaHectares": 1280,
+    "empregosGerados": 42,
+    "transacoesSustentaveis": 18,
+    "vegetationCoverage": 84
+  },
+  {
+    "id": "usr-produtor-02",
+    "name": "Projeto Manguezal Vivo",
+    "email": "manguezal@marajo.eco",
+    "password": "produtor123",
+    "role": "produtor",
+    "areaHectares": 640,
+    "empregosGerados": 26,
+    "transacoesSustentaveis": 12,
+    "vegetationCoverage": 76
+  }
+]

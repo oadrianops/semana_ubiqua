@@ -1,0 +1,70 @@
+:root {
+  --forest: #1b5e20;
+  --leaf: #2e7d32;
+  --sand: #ede6d2;
+  --soil: #5d4037;
+  --ink: #0c120c;
+  --white: #ffffff;
+
+  --fs-h1: clamp(24px, 4vw, 40px);
+  --fs-h2: clamp(20px, 3vw, 28px);
+  --fs-h3: clamp(18px, 2.5vw, 22px);
+  --fs-body: clamp(14px, 1.8vw, 16px);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 12px 28px rgba(12, 18, 12, 0.12);
+  --shadow-strong: 0 20px 48px rgba(27, 94, 32, 0.25);
+  --transition: 180ms ease;
+  --gradient-forest: linear-gradient(135deg, rgba(27, 94, 32, 0.95), rgba(93, 64, 55, 0.85));
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+}
+
+h3 {
+  font-size: var(--fs-h3);
+  font-weight: 500;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: color-mix(in srgb, var(--ink) 80%, white);
+}
+
+ul,
+ol {
+  padding-left: 1.25rem;
+  margin: 0 0 1.25rem;
+}
+
+ul li,
+ol li {
+  margin-bottom: 0.5rem;
+}
+
+strong {
+  color: var(--ink);
+}
+
+small {
+  font-size: 0.85em;
+  color: color-mix(in srgb, var(--ink) 65%, white);
+}
+
