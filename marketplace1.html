@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="assets/css/components.css" />
     <link rel="stylesheet" href="assets/css/utilities.css" />
   </head>
-  <body data-page="marketplace">
+  <body data-page="marketplace1">
     <header class="site-header">
       <div class="container navbar">
         <a class="navbar__brand" href="index.html">
@@ -25,20 +25,22 @@
         </button>
         <nav aria-label="Principal">
           <ul class="navbar__menu">
-            <li data-role-target="admin"><a data-nav-link href="dashboard-admin.html">Admin</a></li>
-            <li data-role-target="empresa"><a data-nav-link href="dashboard-empresa.html">Empresas</a></li>
-            <li data-role-target="produtor"><a data-nav-link href="dashboard-produtor.html">Produtores</a></li>
-            <li data-role-target="auth"><a data-nav-link href="marketplace.html">Marketplace</a></li>
+            <li><a data-nav-link href="index.html">Início</a></li>
+            <li data-role-target="auth" hidden><a data-nav-link href="dashboard-admin.html">Admin</a></li>
+            <li data-role-target="auth" hidden><a data-nav-link href="dashboard-empresa.html">Empresas</a></li>
+            <li data-role-target="auth" hidden><a data-nav-link href="dashboard-produtor.html">Produtores</a></li>
+            <li><a data-nav-link href="marketplace1.html">Marketplace</a></li>
             <li data-role-target="auth"><a data-nav-link href="relatorios.html">Relatórios</a></li>
             <li data-role-target="guest"><a data-nav-link href="cadastro.html">Cadastro</a></li>
             <li data-role-target="guest"><a class="btn btn--ghost" data-action-login href="login.html">Entrar</a></li>
-            <li data-role-target="auth"><button class="btn btn--ghost" type="button" data-action-logout hidden>Sair</button></li>
+            <li data-role-target="auth" hidden><button class="btn btn--ghost" type="button" data-action-logout hidden>Sair</button></li>
           </ul>
           <div class="navbar__menu--mobile" id="menu-principal" data-navbar-menu hidden>
-            <a data-role-target="admin" data-nav-link href="dashboard-admin.html">Admin</a>
-            <a data-role-target="empresa" data-nav-link href="dashboard-empresa.html">Empresas</a>
-            <a data-role-target="produtor" data-nav-link href="dashboard-produtor.html">Produtores</a>
-            <a data-role-target="auth" data-nav-link href="marketplace.html">Marketplace</a>
+            <a data-nav-link href="index.html">Início</a>
+            <a data-role-target="auth" data-nav-link href="dashboard-admin.html" hidden>Admin</a>
+            <a data-role-target="auth" data-nav-link href="dashboard-empresa.html" hidden>Empresas</a>
+            <a data-role-target="auth" data-nav-link href="dashboard-produtor.html" hidden>Produtores</a>
+            <a data-nav-link href="marketplace1.html">Marketplace</a>
             <a data-role-target="auth" data-nav-link href="relatorios.html">Relatórios</a>
             <a data-role-target="guest" data-nav-link href="cadastro.html">Cadastro</a>
             <a class="btn" data-role-target="guest" data-action-login href="login.html">Entrar</a>
@@ -53,11 +55,17 @@
         <header class="stack">
           <h1>Marketplace Maraverde</h1>
           <p class="text-muted">
-            Explore créditos de carbono rastreados na Ilha do Marajó. A IA sugere valores justos com base em cobertura vegetal e histórico.
+            Explore créditos de carbono rastreados na Ilha do Marajó. A IA recomenda preços e destaca o status de auditoria em tempo real.
           </p>
+          <div class="flex flex--wrap">
+            <button class="btn btn--ghost" type="button" data-action-filter="aprovado">Ver aprovados</button>
+            <button class="btn btn--ghost" type="button" data-action-filter="pendente_auditoria">Pendente de auditoria</button>
+            <button class="btn btn--ghost" type="button" data-action-filter="em_negociacao">Em negociação</button>
+            <button class="btn" type="button" data-action-filter="todos">Mostrar todos</button>
+          </div>
         </header>
 
-        <section class="grid grid--responsive" data-marketplace-grid></section>
+        <section class="grid grid--responsive" data-market-grid></section>
       </div>
     </main>
 
@@ -70,6 +78,6 @@
 
     <script type="module" src="assets/js/ui.js"></script>
     <script type="module" src="assets/js/router.js"></script>
-    <script type="module" src="assets/js/pages/marketplace.js"></script>
+    <script type="module" src="assets/js/pages/marketplace1.js"></script>
   </body>
 </html>

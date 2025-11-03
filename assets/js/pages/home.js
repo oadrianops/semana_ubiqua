@@ -128,7 +128,7 @@ registerRoute("home", async () => {
     const secondaryCta = document.querySelector("[data-secondary-cta]");
     if (secondaryCta) {
       secondaryCta.textContent = "Ver créditos públicos";
-      secondaryCta.href = "marketplace.html";
+      secondaryCta.href = "marketplace1.html";
     }
   }
 

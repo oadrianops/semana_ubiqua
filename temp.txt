@@ -1,0 +1,26 @@
+        </a>
+        <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-navbar-toggle>
+          <span class="sr-only">Abrir menu</span>
+          ☰
+        </button>
+        <nav aria-label="Principal">
+          <ul class="navbar__menu">
+            <li><a data-nav-link href="index.html">Início</a></li>
+            <li><a data-nav-link href="marketplace1.html">Marketplace</a></li>
+            <li><a data-nav-link href="relatorios.html">Relatórios</a></li>
+            <li><a data-nav-link href="cadastro.html">Cadastro</a></li>
+            <li data-role-target="guest"><a class="btn btn--ghost" data-action-login href="login.html">Entrar</a></li>
+            <li data-role-target="auth"><button class="btn btn--ghost" type="button" data-action-logout hidden>Sair</button></li>
+          </ul>
+          <div class="navbar__menu--mobile" id="menu-principal" data-navbar-menu hidden>
+            <a data-nav-link href="index.html">Início</a>
+            <a data-nav-link href="marketplace1.html">Marketplace</a>
+            <a data-nav-link href="relatorios.html">Relatórios</a>
+            <a data-nav-link href="cadastro.html">Cadastro</a>
+            <a class="btn" data-role-target="guest" data-action-login href="login.html">Entrar</a>
+            <button class="btn btn--ghost" type="button" data-role-target="auth" data-action-logout hidden>Sair</button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
